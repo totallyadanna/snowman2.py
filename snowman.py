@@ -1,0 +1,18 @@
+import pgzrun
+def draw():
+    screen.fill("blue")
+    screen.draw.filled_circle((300,300),70,color= "white")
+    screen.draw.filled_circle((300,180),60,color= "white")
+    screen.draw.filled_circle((300,80),50,color= "white")
+    screen.draw.filled_circle((280,80),5,color= "black")
+    screen.draw.filled_circle((320,80),5,color= "black")
+    screen.draw.line((360, 175), (400, 300), "black")
+    screen.draw.line((240, 175), (200, 300), "black")
+    screen.draw.filled_circle((300,95),9,color= "orange")
+    screen.draw.filled_circle((310,95),8,color= "orange")
+    screen.draw.filled_circle((320,95),7,color= "orange")
+    screen.draw.filled_circle((330,95),6,color= "orange")
+    screen.draw.filled_circle((340,95),5,color= "orange")
+    screen.draw.filled_circle((300,115),10,color= "black")
+    screen.draw.filled_rect(Rect((290,105),(20,15)),color = "white")
+pgzrun.go()
